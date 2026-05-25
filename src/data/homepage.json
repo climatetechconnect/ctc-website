@@ -211,8 +211,8 @@
         "tags": ["corporates", "founders", "investors"],
         "isFlagship": true,
         "color": "bg-green-100",
-        "prefix": "Climate Tech Summit 2026",
-        "title": "Building Resilience",
+        "prefix": "Independence by Innovation:",
+        "title": "Climate Tech Summit 2026",
         "description": "Antwerp (Belgium)",
         "image": {
           "url": "/img/37.png",
@@ -220,16 +220,42 @@
         },
         "date": {
           "year": 2026,
-          "month": 10,
-          "day": 6
+          "month": 11,
+          "day": 10
         },
         "location": {
-          "place": "TBD",
-          "city": "TBD",
-          "country": "TBD"
+          "place": "ZOO (Room with a View)",
+          "city": "ANTWERP",
+          "country": "BELGIUM"
         },
         "button": {
           "url": "",
+          "label": "read more"
+        }
+      },
+      {
+        "tags": ["A/B founders", "growth investors"],
+        "isFlagship": false,
+        "color": "bg-blue-400",
+        "prefix": "CTC x Endeit Investors:",
+        "title": "Built to Scale",
+        "description": "Amsterdam (The Netherlands)",
+        "image": {
+          "url": "/img/35.png",
+          "alt": "Built to Scale"
+        },
+        "date": {
+          "year": 2026,
+          "month": 5,
+          "day": 27
+        },
+        "location": {
+          "place": "REM",
+          "city": "Amsterdam",
+          "country": "The Netherlands"
+        },
+        "button": {
+          "url": "https://luma.com/zqrew3q1",
           "label": "read more"
         }
       }
