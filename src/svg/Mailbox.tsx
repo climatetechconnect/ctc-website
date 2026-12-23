@@ -27,8 +27,8 @@ export const Mailbox = ({ className = "" }: Props) => (
 		{/* box, filled with the card colour so the orbit passes behind it */}
 		<path fill="#D5EBFF" d="M42 138V92a30 30 0 0 1 60 0v46Z" />
 		<path fill="#D5EBFF" d="M72 62h78a30 30 0 0 1 30 30v46h-78V92a30 30 0 0 0-30-30Z" />
-		{/* star on the door */}
-		<path d="M72 84v28M58 98h28M62 88l20 20M82 88l-20 20" />
+		{/* star on the door, same proportions as the one in the CTC logo */}
+		<path d="M72 86.5v23M53 98h38M58.6 89.7l26.8 16.6M85.4 89.7l-26.8 16.6" />
 		{/* flag */}
 		<circle cx="140" cy="100" r="3" />
 		<path fill="#D5EBFF" d="M140 97V34h24l-6 8 6 8h-24" />
