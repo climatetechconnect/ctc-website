@@ -22,7 +22,16 @@ export const About = () => (
 					</Heading>
 					{page.who.text.map((text) => (
 						<Text key={text} is="p" className="text-lg/8">
-							{text}
+							{/* **text** in onepage.json is shown in bold */}
+							{text.split("**").map((part, i) =>
+								i % 2 ? (
+									<strong key={i} className="font-semibold text-gray-900">
+										{part}
+									</strong>
+								) : (
+									part
+								),
+							)}
 						</Text>
 					))}
 				</div>
