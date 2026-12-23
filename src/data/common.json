@@ -45,35 +45,35 @@
 			"src": "/img/logos/deroos.png",
 			"alt": "deroos logo",
 			"width": 121,
-			"height": 121,
+			"height": 35,
 			"href": "https://www.linkedin.com/company/de-rooseu/about/"
 		},
 		{
 			"src": "/img/logos/amsterdam-standard.png",
 			"alt": "amsterdam standard logo",
 			"width": 230,
-			"height": 230,
+			"height": 35,
 			"href": "https://www.linkedin.com/company/amsterdam-standard/about/"
 		},
 		{
 			"src": "/img/logos/endeit.png",
 			"alt": "endeit logo",
 			"width": 200,
-			"height": 200,
+			"height": 46,
 			"href": "https://www.linkedin.com/company/endeitcapital/about/"
 		},
 		{
 			"src": "/img/logos/vpcapital.png",
 			"alt": "vpcapital logo",
 			"width": 180,
-			"height": 180,
+			"height": 42,
 			"href": "https://www.linkedin.com/company/vpcapital-familyoffice/about/"
 		},
 		{
 			"src": "/img/logos/sfpim.png",
 			"alt": "sfpim logo",
 			"width": 94,
-			"height": 94,
+			"height": 34,
 			"href": "https://www.linkedin.com/company/sfpi-fpim/"
 		}
 	],
