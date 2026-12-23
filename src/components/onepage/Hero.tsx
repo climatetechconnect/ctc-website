@@ -21,16 +21,21 @@ export const Hero = () => (
 							{page.hero.description}
 						</Text>
 					</div>
-					<div className="flex flex-wrap items-center gap-x-7 gap-y-4">
-						<Button variant="secondary" className="text-base xl:text-xl" href="/#join" hasArrow>
-							{page.hero.button}
-						</Button>
-						<a
-							href="#events"
-							className="font-sometype-mono text-md text-gray-900 underline underline-offset-4 hover:text-gray-500"
-						>
-							{page.hero.link}
-						</a>
+					<div className="flex flex-col items-start gap-4 pt-6 lg:pt-10">
+						<Text is="p" className="font-sometype-mono text-2xs">
+							{page.hero.info}
+						</Text>
+						<div className="flex flex-wrap items-center gap-x-7 gap-y-4">
+							<Button variant="secondary" className="text-base xl:text-xl" href="/#join" hasArrow>
+								{page.hero.button}
+							</Button>
+							<a
+								href="#events"
+								className="font-sometype-mono text-md text-gray-900 underline underline-offset-4 hover:text-gray-500"
+							>
+								{page.hero.link}
+							</a>
+						</div>
 					</div>
 				</header>
 				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-3 lg:col-span-4">
