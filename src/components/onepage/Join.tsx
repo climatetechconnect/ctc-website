@@ -2,6 +2,7 @@ import { Container } from "@/components/atoms/Container";
 import { Heading } from "@/components/atoms/Heading";
 import { Text } from "@/components/atoms/Text";
 import { Button } from "@/components/atoms/Button";
+import { Mailbox } from "@/svg/Mailbox";
 import page from "@/data/onepage.json";
 
 const { join, newsletter } = page;
@@ -46,14 +47,15 @@ export const Join = () => (
 					</div>
 				</div>
 				{showNewsletter && (
-					<div className="flex flex-col items-start rounded-2xl bg-blue-400 p-7 md:p-9">
+					<div className="relative flex min-h-96 flex-col items-start overflow-hidden rounded-2xl bg-blue-400 p-7 md:p-9">
+						<Mailbox className="absolute bottom-6 right-5 w-44 text-brown-600 xl:w-52" />
 						<Heading is="h2" className="mb-4 text-3xl font-light">
 							{newsletter.title}
 						</Heading>
 						<Text is="p" className="mb-10 text-gray-900">
 							{newsletter.text}
 						</Text>
-						<div className="mt-auto">
+						<div className="relative z-10 mt-auto">
 							<Button
 								variant="secondary"
 								href={newsletter.url || undefined}
