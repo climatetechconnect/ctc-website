@@ -1,0 +1,122 @@
+{
+	"meta_title": "Climate Tech Connect | The Benelux climate tech community",
+	"meta_description": "Climate Tech Connect brings together climate tech founders, investors and corporates in the Benelux through events and, from 2027, a matchmaking platform.",
+	"hero": {
+		"title": "The Benelux climate tech community",
+		"description": "We connect climate tech founders, investors and corporates, at our events and soon on our own platform.",
+		"button": "Join the platform",
+		"link": "See past events"
+	},
+	"who": {
+		"title": "Who we are",
+		"text": [
+			"Climate Tech Connect is a non-profit foundation focused on the Benelux. Our community consists of climate tech founders, investors, corporates and other people working on climate innovation.",
+			"We believe tackling climate change will happen through strong collaboration. So we make it easier for the right people to meet and create opportunities together."
+		]
+	},
+	"what": {
+		"title": "What we do",
+		"events": {
+			"label": "Events",
+			"title": "We bring people together",
+			"text": "From small dinners and pitch evenings to the Climate Tech Summit, in the Netherlands and Belgium.",
+			"link": "See past events"
+		},
+		"platform": {
+			"label": "Platform · opening in 2027",
+			"title": "We help you meet the right people",
+			"text": "CTC Connect is our new matchmaking platform. Tell us what you're looking for and what you offer, and we'll suggest relevant people to meet, all year round.",
+			"link": "I'm interested"
+		}
+	},
+	"events": {
+		"title": "Past events",
+		"intro": "New events will be announced here.",
+		"items": [
+			{
+				"title": "Climate Tech Summit 2026",
+				"prefix": "Building Resilience",
+				"date": "10 November 2026",
+				"place": "Antwerp",
+				"image": "summit-2026",
+				"url": "https://www.climatetechsummit.nl/",
+				"color": "bg-green-100"
+			},
+			{
+				"title": "Built to Scale",
+				"prefix": "CTC x Endeit",
+				"date": "27 May 2026",
+				"place": "REM, Amsterdam",
+				"image": "built-to-scale",
+				"url": "https://luma.com/zqrew3q1",
+				"color": "bg-white"
+			},
+			{
+				"title": "Action Tables",
+				"prefix": "CTC Impact Dinner",
+				"date": "17 November 2025",
+				"place": "Posthoornkerk, Amsterdam",
+				"image": "action-tables",
+				"url": "https://luma.com/io42ydgr",
+				"color": "bg-white"
+			},
+			{
+				"title": "Scaling Impact in the Port Environment",
+				"prefix": "Climate Tech Deck",
+				"date": "1 July 2025",
+				"place": "RDM, Rotterdam",
+				"image": "port",
+				"url": "https://lu.ma/oeg7sdhd",
+				"color": "bg-white"
+			},
+			{
+				"title": "Emerging Technologies for Future Proof Grids",
+				"prefix": "Exclusive DSO Dinner",
+				"date": "11 June 2025",
+				"place": "DÔME, Antwerp",
+				"image": "dso-dinner",
+				"url": "https://lu.ma/u6qoj1ml",
+				"color": "bg-white"
+			},
+			{
+				"title": "Belgium Pitching @ Norrsken House",
+				"prefix": "CTC Pitchclub Series",
+				"date": "27 May 2025",
+				"place": "Norrsken House, Brussels",
+				"image": "norrsken",
+				"url": "https://lu.ma/ff3nhf10",
+				"color": "bg-white"
+			},
+			{
+				"title": "War Stories from the Dealroom",
+				"prefix": "With Philip de Roos",
+				"date": "4 March 2025",
+				"place": "De Roos office, Amsterdam",
+				"image": "dealroom",
+				"url": "",
+				"color": "bg-white"
+			},
+			{
+				"title": "Climate Tech Summit 2024",
+				"prefix": "Flagship event",
+				"date": "2024",
+				"place": "Posthoornkerk, Amsterdam",
+				"image": "summit-2024",
+				"url": "",
+				"color": "bg-blue-400"
+			}
+		]
+	},
+	"join": {
+		"title": "Interested in joining the platform?",
+		"text": "CTC Connect opens in 2027. Leave us a note with who you are, and we'll get in touch when we start inviting people.",
+		"button": "Leave us a note",
+		"form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeox34mUe2B5pSXkDkmoXeKqH_NVkfq0rjvuzbjaigUA1xH0w/viewform"
+	},
+	"newsletter": {
+		"title": "Stay in the loop",
+		"text": "Get our news and event invitations by email.",
+		"button": "Subscribe",
+		"url": ""
+	}
+}

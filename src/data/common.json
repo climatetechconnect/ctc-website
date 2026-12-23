@@ -80,32 +80,15 @@
 	"footer": {
 		"navigation": [
 			{
-				"label": "About us",
+				"label": "About",
 				"links": [
 					{
-						"label": "Our mission",
-						"url": "/about-us#our-mission"
+						"label": "Who we are",
+						"url": "/#about"
 					},
 					{
 						"label": "The team",
-						"url": "/about-us#team"
-					}
-				]
-			},
-			{
-				"label": "Services",
-				"links": [
-					{
-						"label": "Investor ready",
-						"url": "/services?service=investors"
-					},
-					{
-						"label": "Consortia",
-						"url": "/services?service=consortia"
-					},
-					{
-						"label": "Talent pool",
-						"url": "/services?service=talent-pool"
+						"url": "/#team"
 					}
 				]
 			},
@@ -113,16 +96,21 @@
 				"label": "Community",
 				"links": [
 					{
-						"label": "Events",
+						"label": "What we do",
+						"url": "/#what-we-do"
+					},
+					{
+						"label": "Past events",
 						"url": "/#events"
-					},
+					}
+				]
+			},
+			{
+				"label": "Join",
+				"links": [
 					{
-						"label": "Advisory",
-						"url": "/"
-					},
-					{
-						"label": "Join us",
-						"url": "/membership"
+						"label": "Leave a note",
+						"url": "/#join"
 					}
 				]
 			}

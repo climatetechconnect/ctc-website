@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat, Sometype_Mono } from "next/font/google";
-import { Navigation } from "@/components/organisms/Navigation";
+import { Header } from "@/components/onepage/Header";
 import { Footer } from "@/components/organisms/Footer";
 import "./globals.css";
 
@@ -53,7 +53,7 @@ export default function RootLayout({
 	return (
 		<html lang="en" prefix="og: http://ogp.me/ns#">
 			<body className={`${montserrat.variable} ${sometypeMono.variable}`}>
-				<Navigation />
+				<Header />
 				<main>{children}</main>
 				<Footer />
 			</body>
