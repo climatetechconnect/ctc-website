@@ -31,7 +31,7 @@ export const WhatWeDo = () => (
 						<Heading is="h3" className="mb-4 text-3xl font-light">
 							{card.title}
 						</Heading>
-						<Text is="p" className="mb-10 max-w-100 text-gray-900">
+						<Text is="p" className="mb-10 max-w-100 text-sm/6 text-gray-900">
 							{card.text}
 						</Text>
 						<Button

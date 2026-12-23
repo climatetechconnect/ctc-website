@@ -10,7 +10,7 @@ export const PastEvents = () => (
 			<Heading is="h2" className="mb-4 text-4xl font-light md:text-5xl">
 				{page.events.title}
 			</Heading>
-			<Text is="p" className="mb-12">
+			<Text is="p" className="mb-12 text-sm/6">
 				{page.events.intro}
 			</Text>
 			<ul className="-mx-6 flex snap-x scroll-px-6 gap-4 overflow-x-auto px-6 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
@@ -31,11 +31,11 @@ export const PastEvents = () => (
 							<Text className="mb-3 font-sometype-mono text-sm uppercase text-gray-900">
 								{event.date}
 							</Text>
-							<Text className="text-md text-gray-900">{event.prefix}</Text>
+							<Text className="text-xs/5 text-gray-900">{event.prefix}</Text>
 							<Heading is="h3" className="mb-3 text-2xl">
 								{event.title}
 							</Heading>
-							<Text className="mb-5 text-md text-gray-900">{event.place}</Text>
+							<Text className="mb-5 text-xs/5 text-gray-900">{event.place}</Text>
 							{event.url && (
 								<a
 									href={event.url}

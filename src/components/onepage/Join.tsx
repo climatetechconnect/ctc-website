@@ -33,7 +33,7 @@ export const Join = () => (
 						<Heading is="h2" className="mb-6 text-3xl font-light text-white md:text-5xl">
 							{join.title}
 						</Heading>
-						<Text is="p" className="mb-10 max-w-lg text-lg/8 text-white">
+						<Text is="p" className="mb-10 max-w-lg text-base/7 text-white">
 							{join.text}
 						</Text>
 						<Button
@@ -52,7 +52,7 @@ export const Join = () => (
 						<Heading is="h2" className="mb-4 text-3xl font-light">
 							{newsletter.title}
 						</Heading>
-						<Text is="p" className="mb-10 text-gray-900">
+						<Text is="p" className="mb-10 text-sm/6 text-gray-900">
 							{newsletter.text}
 						</Text>
 						<div className="relative z-10 mt-auto">

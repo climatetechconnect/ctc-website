@@ -21,7 +21,7 @@ export const About = () => (
 						{page.who.mission}
 					</Heading>
 					{page.who.text.map((text) => (
-						<Text key={text} is="p" className="text-lg/8">
+						<Text key={text} is="p" className="text-base/7">
 							{/* **text** in onepage.json is shown in bold */}
 							{text.split("**").map((part, i) =>
 								i % 2 ? (
@@ -57,7 +57,7 @@ export const About = () => (
 									href={member.linkedin}
 									target="_blank"
 									rel="noreferrer"
-									className="font-montserrat text-lg font-semibold text-gray-900 underline-offset-4 hover:underline"
+									className="font-montserrat text-base font-semibold text-gray-900 underline-offset-4 hover:underline"
 								>
 									{member.name}
 								</a>
