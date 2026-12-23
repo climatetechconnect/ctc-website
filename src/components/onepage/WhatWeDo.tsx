@@ -28,10 +28,10 @@ export const WhatWeDo = () => (
 						<Text className={`mb-8 font-sometype-mono text-base uppercase ${card.tag}`}>
 							{card.label}
 						</Text>
-						<Heading is="h3" className="mb-4 text-3xl font-light">
+						<Heading is="h3" className="mb-4 text-balance text-3xl font-light md:text-4xl">
 							{card.title}
 						</Heading>
-						<Text is="p" className="mb-10 max-w-100 text-sm/6 text-gray-900">
+						<Text is="p" className="mb-10 max-w-100 text-base/7 text-gray-900">
 							{card.text}
 						</Text>
 						<Button
