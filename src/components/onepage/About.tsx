@@ -17,6 +17,9 @@ export const About = () => (
 					{page.who.title}
 				</Heading>
 				<div className="flex flex-col gap-5 lg:col-span-3">
+					<Heading is="h3" className="mb-3 text-2xl font-light md:text-3xl">
+						{page.who.mission}
+					</Heading>
 					{page.who.text.map((text) => (
 						<Text key={text} is="p" className="text-lg/8">
 							{text}

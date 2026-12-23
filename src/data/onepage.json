@@ -10,9 +10,11 @@
 	},
 	"who": {
 		"title": "Who we are",
+		"mission": "Our mission: establishing Europe as the climate tech leader.",
 		"text": [
-			"Climate Tech Connect is a non-profit foundation focused on the Benelux. Our community consists of climate tech founders, investors, corporates and other people working on climate innovation.",
-			"We believe tackling climate change will happen through strong collaboration. So we make it easier for the right people to meet and create opportunities together."
+			"Our collective climate efforts in the next decades will determine the fate of a large portion of the planet — it's about time we shift our role from nature takers to nature stewards.",
+			"That's why we created CTC — we believe that tackling climate change will happen through strong collaborations between climate innovators & change makers.",
+			"To bridge the climate finance gap and scale impactful solutions globally, we unite innovations with the resources and partners they need."
 		]
 	},
 	"what": {
