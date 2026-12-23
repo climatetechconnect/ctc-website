@@ -14,8 +14,16 @@ export const Mailbox = ({ className = "" }: Props) => (
 		className={className}
 	>
 		{/* orbit */}
-		<ellipse cx="110" cy="98" rx="104" ry="34" transform="rotate(-18 110 98)" />
-		<circle cx="208.9" cy="65.9" r="3.5" fill="currentColor" stroke="none" />
+		<g transform="rotate(-18 110 98)">
+			<ellipse cx="110" cy="98" rx="104" ry="34" />
+			<circle r="3.5" fill="currentColor" stroke="none">
+				<animateMotion
+					dur="9s"
+					repeatCount="indefinite"
+					path="M214 98A104 34 0 0 1 6 98A104 34 0 0 1 214 98Z"
+				/>
+			</circle>
+		</g>
 		{/* box, filled with the card colour so the orbit passes behind it */}
 		<path fill="#D5EBFF" d="M42 138V92a30 30 0 0 1 60 0v46Z" />
 		<path fill="#D5EBFF" d="M72 62h78a30 30 0 0 1 30 30v46h-78V92a30 30 0 0 0-30-30Z" />
