@@ -1,19 +1,17 @@
 import Link from "next/link";
 import { LogoIcon } from "@/svg/LogoIcon";
-import { Text } from "@/components/atoms/Text";
+import { Logotype } from "@/svg/Logotype";
 
 export const Header = () => (
-	<header className="relative z-40 h-24 lg:h-30">
-		<div className="fixed flex h-24 w-full items-center justify-between bg-gray-100/90 px-6 lg:h-30 lg:px-8">
-			<Text className="text-2xs font-medium tracking-3">
-				<Link className="text-brown-600 transition-colors hover:text-gray-900" href="/">
-					Climate
-					<br />
-					Tech
-					<br />
-					Connect
-				</Link>
-			</Text>
+	<header className="relative z-40 h-20 lg:h-24">
+		<div className="fixed flex h-20 w-full items-center justify-between bg-gray-100/90 px-6 lg:h-24 lg:px-8">
+			<Link
+				href="/"
+				aria-label="Climate Tech Connect"
+				className="text-brown-600 transition-colors hover:text-gray-900"
+			>
+				<Logotype className="h-11 w-auto lg:h-[3.25rem]" />
+			</Link>
 			<Link
 				href="/"
 				aria-label="Climate Tech Connect home"
