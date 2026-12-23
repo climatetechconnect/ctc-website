@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 const Home = () => (
 	<div>
 		<Hero />
-		<About />
 		<WhatWeDo />
 		<PastEvents />
 		<LogosSection heading="Our partners" logos={common.our_partners} />
 		<Join />
+		<About />
 	</div>
 );
 
