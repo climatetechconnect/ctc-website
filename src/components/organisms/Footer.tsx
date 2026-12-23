@@ -11,7 +11,7 @@ import { DownloadIcon } from "@/svg/DownloadIcon";
 
 export const Footer = () => {
 	return (
-		<footer className="relative">
+		<footer className="relative pt-16 md:pt-24">
 			<Container className="relative z-20">
 				<AnimatedMultipleCircles className="relative z-10 h-32 md:h-48" />
 			</Container>
