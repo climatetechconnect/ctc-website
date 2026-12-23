@@ -5,18 +5,8 @@ import { Text } from "@/components/atoms/Text";
 import { Button } from "@/components/atoms/Button";
 import { AnimatedCircle } from "@/components/atoms/AnimatedCircle";
 import { Star } from "@/svg/Star";
+import { GreenGradient } from "@/svg/GreenGradient";
 import page from "@/data/onepage.json";
-
-const Photo = ({ src, label, alt }: { src: string; label?: string; alt: string }) => (
-	<div className="relative min-h-52 w-full overflow-hidden rounded-2xl bg-gray-300">
-		<Image src={src} alt={alt} fill className="object-cover" />
-		{label && (
-			<Text className="absolute bottom-5 left-0 rounded-r-2xl bg-white py-1 pl-4 pr-3 font-sometype-mono text-3xs uppercase xl:text-2xs">
-				{label}
-			</Text>
-		)}
-	</div>
-);
 
 export const Hero = () => (
 	<section className="overflow-hidden">
@@ -43,35 +33,76 @@ export const Hero = () => (
 						</a>
 					</div>
 				</header>
-				<div className="grid grid-cols-2 gap-3.5 sm:h-200 sm:grid-cols-3 lg:col-span-4">
-					<div className="grid gap-3.5 sm:grid-rows-[3fr_2fr]">
-						<Photo src="/img/1.png" label="Events" alt="Climate Tech Summit in the Posthoornkerk" />
-						<div className="flex min-h-36 items-end rounded-2xl bg-green-500 p-4">
-							<Text className="text-base text-gray-900">
-								Founders, investors and corporates in one room
-							</Text>
-						</div>
-					</div>
-					<div className="grid gap-3.5 sm:grid-rows-[2fr_3fr]">
-						<div className="relative min-h-36 overflow-hidden rounded-2xl bg-gray-800 p-4">
-							<Text className="relative z-10 text-base text-white">
-								CTC Connect, our new platform, opens in 2027
-							</Text>
-							<AnimatedCircle
-								orbitSpeed={2500}
-								className="absolute -bottom-12 -right-8 w-full -rotate-[30deg] opacity-80"
-								orbitingObject={<Star className="h-4 w-4 text-green-600" />}
+				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-3 lg:col-span-4">
+					<div className="grid grid-rows-5 gap-3.5">
+						<div className="relative row-span-3 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
+							<Image
+								src="/img/1.png"
+								alt="Climate Tech Summit in the Posthoornkerk"
+								fill
+								className="object-cover"
 							/>
+							<Text className="absolute bottom-5 left-0 block max-w-full rounded-r-2xl bg-white py-1 pl-4 pr-3 text-right font-sometype-mono text-base uppercase sm:text-2xs/4 md:text-4xs lg:text-3xs xl:text-2xs/5">
+								Climate tech events
+							</Text>
 						</div>
-						<Photo src="/img/2.png" label="Community" alt="Guests listening at a CTC event" />
+						<div className="row-span-2 flex w-full items-end justify-start rounded-2xl bg-green-500 p-6 pb-[66%] sm:p-4 sm:pb-0 md:p-2 lg:p-3 xl:p-4">
+							<Text className="text-xl sm:text-base md:text-2xs lg:text-sm xl:text-base 2xl:text-lg">
+								Be matched with a strategic partner from the ecosystem
+							</Text>
+						</div>
 					</div>
-					<div className="col-span-2 grid grid-cols-2 gap-3.5 sm:col-span-1 sm:grid-cols-1 sm:grid-rows-2">
-						<Photo src="/img/3.png" alt="Two speakers on stage" />
-						<Photo
-							src="/img/4.png"
-							label="Shared knowledge"
-							alt="Panel discussion at a CTC event"
-						/>
+					<div className="grid grid-rows-2 gap-3.5">
+						<div className="relative row-span-1 w-full overflow-hidden rounded-2xl bg-gray-800 p-6 pb-[66%] sm:p-4 sm:pb-0 md:p-2 lg:p-3 xl:p-4">
+							<Text className="text-xl sm:text-base md:text-2xs lg:text-sm xl:text-base 2xl:text-lg">
+								Get access to curated, exclusive experiences
+							</Text>
+							<div className="absolute -right-10 top-0 w-full pb-[100%] sm:bottom-0 sm:top-auto lg:-right-5">
+								<AnimatedCircle
+									orbitSpeed={2500}
+									className="absolute left-1/2 top-1/2 w-full -translate-x-1/2 -translate-y-1/2 -rotate-[30deg]"
+									orbitingObject={<Star className="h-4 w-4 rotate-6 text-brown-600" />}
+								/>
+								<AnimatedCircle
+									className="absolute left-1/2 top-1/2 w-full -translate-x-1/2 -translate-y-1/2"
+									orbitDirection="counterclockwise"
+									orbitingObject={<div className="h-2 w-2 rounded-full bg-brown-600" />}
+								/>
+							</div>
+						</div>
+						<div className="relative row-span-1 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
+							<Image
+								src="/img/2.png"
+								alt="Guests listening at a CTC event"
+								fill
+								className="object-cover"
+							/>
+							<Text className="absolute bottom-5 left-0 block max-w-full rounded-r-2xl bg-white px-2 py-1 text-right font-sometype-mono text-base uppercase sm:text-2xs/4 md:text-4xs lg:text-3xs xl:text-2xs/5">
+								Climate community
+							</Text>
+						</div>
+					</div>
+					<div className="grid grid-rows-10 gap-3.5">
+						<div className="relative row-span-4 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
+							<Image src="/img/3.png" alt="Two speakers on stage" fill className="object-cover" />
+							<Text className="absolute left-0 top-5 block max-w-full rounded-r-2xl bg-white py-1 pl-4 pr-3 text-right font-sometype-mono text-base uppercase sm:text-2xs/4 md:text-4xs lg:text-3xs xl:text-2xs/5">
+								Partnerships
+							</Text>
+						</div>
+						<div className="relative row-span-3 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
+							<Image
+								src="/img/4.png"
+								alt="Panel discussion at a CTC event"
+								fill
+								className="object-cover"
+							/>
+							<Text className="absolute bottom-5 left-0 block max-w-full rounded-r-2xl bg-white py-1 pl-4 pr-3 text-right font-sometype-mono text-base uppercase sm:text-2xs/4 md:text-4xs lg:text-3xs xl:text-2xs/5">
+								Strategic advisory
+							</Text>
+						</div>
+						<div className="sm:pb-auto relative row-span-3 hidden w-full items-start justify-start rounded-2xl bg-pink-500 p-6 pb-[66%] sm:flex sm:p-4 md:p-2 lg:p-3 xl:p-4">
+							<GreenGradient className="absolute right-0 top-0 z-0 w-3/4 lg:w-40" />
+						</div>
 					</div>
 				</div>
 			</div>
