@@ -2,19 +2,32 @@ import { Container } from "@/components/atoms/Container";
 import { Heading } from "@/components/atoms/Heading";
 import { Text } from "@/components/atoms/Text";
 import { Button } from "@/components/atoms/Button";
-import { GreenGradient } from "@/svg/GreenGradient";
 import page from "@/data/onepage.json";
 
 const { join, newsletter } = page;
 // Without a newsletter link the block is shown only in the local draft, never on the live site.
 const showNewsletter = newsletter.url !== "" || process.env.NODE_ENV === "development";
 
+// Many small steps, so the green fades into the dark background without a visible edge.
+const glow = `radial-gradient(ellipse 75% 120% at 100% 100%, ${[
+	[0.5, 0],
+	[0.42, 12],
+	[0.32, 25],
+	[0.22, 38],
+	[0.13, 52],
+	[0.06, 67],
+	[0.02, 83],
+	[0, 100],
+]
+	.map(([opacity, stop]) => `rgba(41, 231, 148, ${opacity}) ${stop}%`)
+	.join(", ")})`;
+
 export const Join = () => (
 	<section id="join" className="scroll-mt-24">
 		<Container className="py-20 md:py-28">
 			<div className={`grid gap-5 ${showNewsletter ? "lg:grid-cols-3" : ""}`}>
 				<div className="relative overflow-hidden rounded-2xl bg-gray-800 p-7 md:p-12 lg:col-span-2">
-					<GreenGradient className="absolute -bottom-24 -right-24 w-96 opacity-60" />
+					<div aria-hidden className="absolute inset-0" style={{ background: glow }} />
 					<div className="relative z-10">
 						<Heading is="h2" className="mb-6 text-3xl font-light text-white md:text-5xl">
 							{join.title}
