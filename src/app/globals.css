@@ -10,15 +10,19 @@ body {
 	@apply bg-gray-100;
 }
 
-/* Top bar emblem: one slow clockwise turn, then a short rest */
+/* Top bar emblem: rests 8 seconds, then makes a 2 second half turn clockwise */
 .emblem-spin {
-	animation: emblem-spin 5s ease-in-out infinite;
+	animation: emblem-spin 20s ease-in-out infinite;
 }
 
 @keyframes emblem-spin {
 	0%,
 	40% {
 		transform: rotate(0deg);
+	}
+	50%,
+	90% {
+		transform: rotate(180deg);
 	}
 	100% {
 		transform: rotate(360deg);
