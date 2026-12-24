@@ -44,16 +44,16 @@ export const PastEvents = () => (
 									/>
 								</>
 							)}
+						</div>
+						<div className="relative flex grow flex-col items-start p-6">
 							{event.label && (
-								<div className="absolute right-4 top-4 flex h-28 w-28 -rotate-12 items-center justify-center">
+								<div className="absolute right-5 top-4 flex h-14 w-14 items-center justify-center">
 									<Badge className="absolute inset-0 h-full w-full" />
-									<Text className="relative w-min text-center font-sometype-mono text-2xs/4 lowercase text-white">
+									<Text className="relative w-min text-center font-sometype-mono text-4xs/[0.625rem] lowercase text-white">
 										{event.label}
 									</Text>
 								</div>
 							)}
-						</div>
-						<div className="flex grow flex-col items-start p-6">
 							<Text className="mb-3 font-sometype-mono text-sm uppercase text-gray-900">
 								{event.date}
 							</Text>
