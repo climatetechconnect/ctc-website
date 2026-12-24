@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { LogoIcon } from "@/svg/LogoIcon";
+import { SpinningLogo } from "@/svg/SpinningLogo";
 import { Logotype } from "@/svg/Logotype";
 
 export const Header = () => (
@@ -17,7 +17,7 @@ export const Header = () => (
 				aria-label="Climate Tech Connect home"
 				className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
 			>
-				<LogoIcon className="w-12 fill-gray-500" />
+				<SpinningLogo className="w-12 fill-gray-500" />
 			</Link>
 			<Link
 				href="/#join"
