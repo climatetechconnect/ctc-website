@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Container } from "@/components/atoms/Container";
 import { Heading } from "@/components/atoms/Heading";
 import { Text } from "@/components/atoms/Text";
-import { AnimatedCircle } from "@/components/atoms/AnimatedCircle";
 import { Badge } from "@/svg/Badge";
 import page from "@/data/onepage.json";
 
@@ -24,26 +23,12 @@ export const PastEvents = () => (
 						<div
 							className={`relative h-52 w-full shrink-0 overflow-hidden bg-gray-800 ${index === all.length - 1 ? "lg:h-64 lg:w-2/3" : ""}`}
 						>
-							{event.image ? (
-								<Image
-									src={`/img/events/past/${event.image}.jpg`}
-									alt={event.title}
-									fill
-									className="object-cover"
-								/>
-							) : (
-								<>
-									<AnimatedCircle
-										className="absolute left-[8%] top-[34%] h-16 w-64 -rotate-12"
-										orbitSpeed={2400}
-									/>
-									<AnimatedCircle
-										className="absolute left-[8%] top-[34%] h-16 w-64 rotate-12"
-										orbitDirection="counterclockwise"
-										orbitSpeed={2400}
-									/>
-								</>
-							)}
+							<Image
+								src={`/img/events/past/${event.image}.jpg`}
+								alt={event.title}
+								fill
+								className="object-cover"
+							/>
 						</div>
 						<div className="relative flex grow flex-col items-start p-6">
 							{event.label && (
