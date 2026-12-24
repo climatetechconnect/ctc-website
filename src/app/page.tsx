@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/onepage/Hero";
+import { ClimateTech } from "@/components/onepage/ClimateTech";
 import { About } from "@/components/onepage/About";
 import { WhatWeDo } from "@/components/onepage/WhatWeDo";
 import { PastEvents } from "@/components/onepage/PastEvents";
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 const Home = () => (
 	<div>
 		<Hero />
+		<ClimateTech />
 		<WhatWeDo />
 		<PastEvents />
 		<LogosSection heading="Our partners" logos={common.our_partners} />
