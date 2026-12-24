@@ -48,7 +48,7 @@
 			},
 			{
 				"title": "Built to Scale",
-				"prefix": "CTC x Endeit",
+				"prefix": "CTC x Endeit Capital",
 				"date": "27 May 2026",
 				"place": "REM, Amsterdam",
 				"image": "built-to-scale",
@@ -56,8 +56,8 @@
 				"color": "bg-white"
 			},
 			{
-				"title": "Action Tables",
-				"prefix": "CTC Impact Dinner",
+				"title": "Benelux Climate Tech Dinner",
+				"prefix": "Impact Tables",
 				"date": "17 November 2025",
 				"place": "Posthoornkerk, Amsterdam",
 				"image": "action-tables",
@@ -66,7 +66,7 @@
 			},
 			{
 				"title": "Scaling Impact in the Port Environment",
-				"prefix": "Climate Tech Deck",
+				"prefix": "Climate Tech on Deck",
 				"date": "1 July 2025",
 				"place": "RDM, Rotterdam",
 				"image": "port",
@@ -102,7 +102,7 @@
 			},
 			{
 				"title": "Climate Tech Summit 2024",
-				"prefix": "Flagship event",
+				"prefix": "First edition",
 				"date": "2024",
 				"place": "Posthoornkerk, Amsterdam",
 				"image": "summit-2024",
