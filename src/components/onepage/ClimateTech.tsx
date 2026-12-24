@@ -27,34 +27,6 @@ const cards = section.pillars.map(({ title, text, items }, index) => ({
 	),
 }));
 
-type TickerProps = {
-	items: string[];
-	itemClassName: string;
-	className?: string;
-};
-
-// The list is shown twice so the loop has no gap; screen readers only get the first one.
-const Ticker = ({ items, itemClassName, className = "" }: TickerProps) => (
-	<div className="ticker flex overflow-hidden">
-		{[false, true].map((isCopy) => (
-			<ul
-				key={String(isCopy)}
-				aria-hidden={isCopy}
-				className={`ticker-track flex shrink-0 items-center ${className}`}
-			>
-				{items.map((item) => (
-					<li key={item} className={`flex items-center whitespace-nowrap ${itemClassName}`}>
-						{item}
-						<span aria-hidden className="mx-5 text-base text-brown-600">
-							✺
-						</span>
-					</li>
-				))}
-			</ul>
-		))}
-	</div>
-);
-
 export const ClimateTech = () => (
 	<section id="climate-tech" className="scroll-mt-24 bg-white py-20 md:py-28">
 		<Container>
@@ -76,19 +48,6 @@ export const ClimateTech = () => (
 			<div className="mt-14">
 				<Cards cards={cards} />
 			</div>
-			<Text is="p" className="mb-8 mt-16 font-sometype-mono text-base uppercase text-blue-600">
-				{section.taxonomy_title}
-			</Text>
 		</Container>
-		<Ticker
-			items={section.categories}
-			itemClassName="font-montserrat text-3xl font-light text-gray-900 md:text-4xl"
-		/>
-		<div className="h-6" />
-		<Ticker
-			items={section.topics}
-			itemClassName="font-sometype-mono text-base lowercase text-gray-500"
-			className="ticker-reverse"
-		/>
 	</section>
 );

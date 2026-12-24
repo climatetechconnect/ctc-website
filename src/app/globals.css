@@ -34,32 +34,3 @@ body {
 		animation: none;
 	}
 }
-
-/* Moving climate tech categories; they pause when you point at them */
-.ticker-track {
-	animation: ticker 70s linear infinite;
-}
-
-.ticker-reverse {
-	animation-direction: reverse;
-}
-
-.ticker:hover .ticker-track {
-	animation-play-state: paused;
-}
-
-@keyframes ticker {
-	to {
-		transform: translateX(-100%);
-	}
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.ticker {
-		overflow-x: auto;
-	}
-
-	.ticker-track {
-		animation: none;
-	}
-}

@@ -23,13 +23,22 @@
 					"renewable energy",
 					"energy storage & batteries",
 					"grid infrastructure",
-					"industrial decarbonization"
+					"industrial decarbonization",
+					"electric vehicles & charging",
+					"alternative fuels"
 				]
 			},
 			{
 				"title": "Resources",
 				"text": "Smarter use of materials, water and food, so that what we have goes further.",
-				"items": ["circular materials", "water treatment", "food waste", "regenerative agriculture"]
+				"items": [
+					"circular materials",
+					"water treatment",
+					"food waste",
+					"regenerative agriculture",
+					"alternative proteins",
+					"biotech & new materials"
+				]
 			},
 			{
 				"title": "A resilient earth",
@@ -38,41 +47,12 @@
 					"ecosystem restoration",
 					"nature-based solutions",
 					"early warning systems",
-					"low carbon buildings"
+					"low carbon buildings",
+					"carbon capture & removal",
+					"climate risk prediction",
+					"climate finance & reporting"
 				]
 			}
-		],
-		"taxonomy_title": "It’s broader than you might think",
-		"categories": [
-			"Energy",
-			"Industry & circular economy",
-			"Mobility & transportation",
-			"Built environment & construction",
-			"Food & agriculture",
-			"Water systems",
-			"Carbon capture & removal",
-			"Adaptation & risk prediction",
-			"Biotech & new materials",
-			"Nature & biodiversity",
-			"Climate finance & reporting"
-		],
-		"topics": [
-			"energy storage & batteries",
-			"grid infrastructure",
-			"renewable energy",
-			"industrial decarbonization",
-			"circular materials",
-			"electric vehicles & charging",
-			"alternative fuels",
-			"low carbon buildings",
-			"regenerative agriculture",
-			"alternative proteins",
-			"food waste",
-			"water treatment",
-			"direct air capture",
-			"early warning systems",
-			"ecosystem restoration",
-			"carbon accounting"
 		]
 	},
 	"who": {

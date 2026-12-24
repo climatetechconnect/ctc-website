@@ -30,7 +30,8 @@ export const AnimatedList = ({ items, className = "" }: Props) => {
 	useAnimationFrame((time) => {
 		if (!firstListRef.current || !secondListRef.current || !thirdListRef.current) return;
 
-		const speed = time / 100;
+		// Longer lists take longer, so the text always moves at the same pace
+		const speed = time / (25 * items.length);
 		const x = (speed * -1) % 100;
 		firstListRef.current.style.transform = `translateX(${x}%)`;
 		secondListRef.current.style.transform = `translateX(${x}%)`;
