@@ -44,7 +44,18 @@
 				"place": "Antwerp",
 				"image": "summit-2026",
 				"url": "https://www.climatetechsummit.nl/",
-				"color": "bg-green-100"
+				"color": "bg-green-100",
+				"label": ""
+			},
+			{
+				"title": "Equans Innovation Tables",
+				"prefix": "By Equans Netherlands",
+				"date": "1 October 2026",
+				"place": "Nxt Museum, Amsterdam",
+				"image": "",
+				"url": "https://luma.com/EquansInnovationTables",
+				"color": "bg-white",
+				"label": "supporting partner"
 			},
 			{
 				"title": "Built to Scale",
@@ -53,7 +64,8 @@
 				"place": "REM, Amsterdam",
 				"image": "built-to-scale",
 				"url": "https://luma.com/zqrew3q1",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "Benelux Climate Tech Dinner",
@@ -62,7 +74,8 @@
 				"place": "Posthoornkerk, Amsterdam",
 				"image": "action-tables",
 				"url": "https://luma.com/io42ydgr",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "Scaling Impact in the Port Environment",
@@ -71,7 +84,8 @@
 				"place": "RDM, Rotterdam",
 				"image": "port",
 				"url": "https://lu.ma/oeg7sdhd",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "Emerging Technologies for Future Proof Grids",
@@ -80,7 +94,8 @@
 				"place": "DÔME, Antwerp",
 				"image": "dso-dinner",
 				"url": "https://lu.ma/u6qoj1ml",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "Belgium Pitching @ Norrsken House",
@@ -89,7 +104,8 @@
 				"place": "Norrsken House, Brussels",
 				"image": "norrsken",
 				"url": "https://lu.ma/ff3nhf10",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "War Stories from the Dealroom",
@@ -98,7 +114,8 @@
 				"place": "De Roos office, Amsterdam",
 				"image": "dealroom",
 				"url": "",
-				"color": "bg-white"
+				"color": "bg-white",
+				"label": ""
 			},
 			{
 				"title": "Climate Tech Summit 2024",
@@ -107,7 +124,8 @@
 				"place": "Posthoornkerk, Amsterdam",
 				"image": "summit-2024",
 				"url": "",
-				"color": "bg-blue-400"
+				"color": "bg-blue-400",
+				"label": ""
 			}
 		]
 	},
