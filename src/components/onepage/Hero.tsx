@@ -17,8 +17,13 @@ export const Hero = () => (
 						<Heading className="mb-8 text-4xl font-extralight tracking-wider xl:text-6xl/[4.5rem]">
 							{page.hero.title}
 						</Heading>
-						<Text is="p" className="mb-4 text-2xl font-light text-gray-900">
-							{page.hero.tagline}
+						<Text is="p" className="relative mb-4 w-fit pr-12 text-2xl font-normal">
+							<span className="twinkle-text">{page.hero.tagline}</span>
+							<span aria-hidden>
+								<Star className="twinkle-star absolute right-5 top-0 w-4 fill-green-600" />
+								<Star className="twinkle-star absolute bottom-0 right-1 w-3 [animation-delay:0.8s]" />
+								<Star className="twinkle-star absolute -top-2 right-1 w-2 [animation-delay:1.6s]" />
+							</span>
 						</Text>
 						<Text is="p" className="max-w-100 text-base/7">
 							{page.hero.description}
