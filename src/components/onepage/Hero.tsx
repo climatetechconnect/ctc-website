@@ -102,7 +102,7 @@ export const Hero = () => (
 								className="object-cover"
 							/>
 							<Text className="absolute bottom-5 left-0 block max-w-full rounded-r-2xl bg-white py-1 pl-4 pr-3 text-right font-sometype-mono text-base uppercase sm:text-2xs/4 md:text-4xs lg:text-3xs xl:text-2xs/5">
-								Strategic advisory
+								Matchmaking
 							</Text>
 						</div>
 						<div className="sm:pb-auto relative row-span-3 hidden w-full items-start justify-start rounded-2xl bg-pink-500 p-6 pb-[66%] sm:flex sm:p-4 md:p-2 lg:p-3 xl:p-4">
