@@ -70,7 +70,7 @@ export const Card = ({
 					className={`absolute left-0 top-0 flex h-full cursor-pointer flex-col items-start justify-between overflow-hidden rounded-lg transition-opacity ${open ? "z-0 opacity-0" : "z-10 opacity-100"}`}
 					style={{ width: isLargeScreen ? `${closedWidth}px` : "100%" }}
 				>
-					<Text className="w-full hyphens-auto break-words px-4 py-5 text-left text-xl font-normal text-gray-900 md:px-6 md:py-7 md:text-2xl lg:text-xl xl:px-9 xl:py-10 xl:text-3xl">
+					<Text className="w-full hyphens-auto break-words px-6 py-5 text-left text-2xl font-normal text-gray-900 md:py-7 lg:px-5 lg:text-lg xl:px-6 xl:py-10 xl:text-2xl">
 						{card.title}
 					</Text>
 					<BigArrow className="absolute bottom-0 right-0 w-16 self-end md:w-24 lg:w-32 xl:w-44" />

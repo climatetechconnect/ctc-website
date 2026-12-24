@@ -18,15 +18,28 @@
 		"pillars": [
 			{
 				"title": "Independence",
-				"text": "Clean energy made close to home, and strong industry that relies less on imports."
+				"text": "Clean energy made close to home, and strong industry that relies less on imports.",
+				"items": [
+					"renewable energy",
+					"energy storage & batteries",
+					"grid infrastructure",
+					"industrial decarbonization"
+				]
 			},
 			{
 				"title": "Resources",
-				"text": "Smarter use of materials, water and food, so that what we have goes further."
+				"text": "Smarter use of materials, water and food, so that what we have goes further.",
+				"items": ["circular materials", "water treatment", "food waste", "regenerative agriculture"]
 			},
 			{
 				"title": "A resilient earth",
-				"text": "Healthy nature, and cities that can handle heat, floods and drought."
+				"text": "Healthy nature, and cities that can handle heat, floods and drought.",
+				"items": [
+					"ecosystem restoration",
+					"nature-based solutions",
+					"early warning systems",
+					"low carbon buildings"
+				]
 			}
 		],
 		"taxonomy_title": "It’s broader than you might think",
