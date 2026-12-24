@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
-import { Montserrat, Sometype_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { Header } from "@/components/onepage/Header";
 import { Footer } from "@/components/organisms/Footer";
 import "./globals.css";
 
-const montserrat = Montserrat({
-	weight: ["200", "300", "400", "600", "700"],
+// Font files are kept in the project, so the site never depends on Google Fonts being reachable.
+const montserrat = localFont({
+	src: "../fonts/Montserrat-latin.woff2",
+	weight: "100 900",
 	variable: "--font-montserrat",
-	subsets: ["latin"],
 });
 
-const sometypeMono = Sometype_Mono({
-	weight: ["400", "700"],
+const sometypeMono = localFont({
+	src: "../fonts/SometypeMono-latin.woff2",
+	weight: "400 700",
 	variable: "--font-sometype-mono",
-	subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
