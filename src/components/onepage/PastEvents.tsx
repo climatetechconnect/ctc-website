@@ -21,13 +21,13 @@ export const PastEvents = () => (
 						className={`flex w-[80vw] shrink-0 snap-start flex-col overflow-hidden rounded-2xl sm:w-auto ${event.color} ${index === 0 ? "sm:col-span-2" : ""} ${index === all.length - 1 ? "lg:col-span-3 lg:flex-row" : ""}`}
 					>
 						<div
-							className={`relative h-52 w-full shrink-0 overflow-hidden bg-gray-800 ${index === all.length - 1 ? "lg:h-64 lg:w-2/3" : ""}`}
+							className={`relative h-52 w-full shrink-0 overflow-hidden bg-gray-800 ${index === 0 ? "sm:h-72" : ""} ${index < 2 ? "lg:h-80" : ""} ${index === all.length - 1 ? "lg:h-64 lg:w-2/3" : ""}`}
 						>
 							<Image
 								src={`/img/events/past/${event.image}.jpg`}
 								alt={event.title}
 								fill
-								className="object-cover"
+								className={`object-cover ${index === 0 ? "object-[50%_45%]" : ""}`}
 							/>
 						</div>
 						<div className="relative flex grow flex-col items-start p-6">
