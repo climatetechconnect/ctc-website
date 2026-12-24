@@ -17,6 +17,9 @@ export const Hero = () => (
 						<Heading className="mb-8 text-4xl font-extralight tracking-wider xl:text-6xl/[4.5rem]">
 							{page.hero.title}
 						</Heading>
+						<Text is="p" className="mb-4 text-2xl font-light text-gray-900">
+							{page.hero.tagline}
+						</Text>
 						<Text is="p" className="max-w-100 text-base/7">
 							{page.hero.description}
 						</Text>
