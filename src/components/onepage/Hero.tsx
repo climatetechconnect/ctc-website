@@ -41,7 +41,7 @@ export const Hero = () => (
 						</div>
 					</div>
 				</header>
-				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-3 lg:col-span-4 xl:col-span-1">
+				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-[1.2fr_1fr_1fr] lg:col-span-4 xl:col-span-1">
 					<div className="grid grid-rows-5 gap-3.5">
 						<div className="relative row-span-3 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
 							<Image
