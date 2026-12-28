@@ -108,8 +108,11 @@ export const Hero = () => (
 								Matchmaking
 							</Text>
 						</div>
-						<div className="sm:pb-auto relative row-span-3 hidden w-full items-start justify-start rounded-2xl bg-pink-500 p-6 pb-[66%] sm:flex sm:p-4 md:p-2 lg:p-3 xl:p-4">
+						<div className="sm:pb-auto relative row-span-3 hidden w-full items-end justify-start overflow-hidden rounded-2xl bg-pink-500 p-6 pb-[66%] sm:flex sm:p-4 md:p-2 lg:p-3 xl:p-4">
 							<GreenGradient className="absolute right-0 top-0 z-0 w-3/4 lg:w-40" />
+							<Text className="relative z-10 text-xl sm:text-base md:text-2xs lg:text-sm xl:text-base 2xl:text-lg">
+								Stay connected and up to date, all year round
+							</Text>
 						</div>
 					</div>
 				</div>
