@@ -62,7 +62,7 @@ export const Hero = () => (
 					</div>
 					<div className="grid grid-rows-2 gap-3.5">
 						<div className="relative row-span-1 w-full overflow-hidden rounded-2xl bg-gray-800 p-6 pb-[66%] sm:p-4 sm:pb-0 md:p-2 lg:p-3 xl:p-4">
-							<Text className="text-xl sm:text-base md:text-2xs lg:text-sm xl:text-base 2xl:text-lg">
+							<Text className="relative z-10 text-xl text-white sm:text-base md:text-2xs lg:text-sm xl:text-base 2xl:text-lg">
 								Get access to curated, exclusive experiences
 							</Text>
 							<div className="absolute -right-10 top-0 w-full pb-[100%] sm:bottom-0 sm:top-auto lg:-right-5">
