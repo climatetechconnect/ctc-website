@@ -105,6 +105,12 @@ export const Footer = () => {
 									{common.footer.contact_email}
 								</a>
 							</Text>
+							<Link
+								href="/privacy"
+								className="mt-2 font-sometype-mono text-3xs font-bold text-gray-500 underline decoration-1 underline-offset-2 transition-colors hover:text-gray-700"
+							>
+								Privacy statement
+							</Link>
 							<a
 								href="/pdf/ctc-policy-plan.pdf"
 								download

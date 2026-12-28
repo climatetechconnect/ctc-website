@@ -1,0 +1,58 @@
+{
+	"meta_title": "Privacy statement | Climate Tech Connect",
+	"meta_description": "What personal data Climate Tech Connect collects, why, and what your rights are.",
+	"title": "Privacy statement",
+	"updated": "Last updated: 28 December 2026",
+	"intro": "We only ask for data we need to connect people, and we never sell it. Here you can read what we collect, why, and what you can ask us to do with it.",
+	"sections": [
+		{
+			"title": "Who we are",
+			"text": [
+				"Stichting Climate Tech Connect (KVK 96708700), based in the Netherlands, is responsible for your data. Questions or requests? Email us at contact@climatetechconnect.nl."
+			]
+		},
+		{
+			"title": "What we collect and why",
+			"text": [
+				"**When you join the waitlist:** what you fill in on our form, such as your name, email address, company, role and what you're interested in. We use this to get in touch with you, to decide who to invite to the platform first, and to invite you. We do this because you asked us to.",
+				"**When you subscribe to our newsletter:** your email address and, if you fill them in, your name and company. We use this to send you our news and event invitations. We do this with your consent, and you can unsubscribe at any time with the link in every email. Our newsletter tool can also show us whether an email was opened or a link was clicked.",
+				"**When you email us:** your message and contact details, so that we can answer you.",
+				"**When you visit this website:** we don't use analytics or tracking cookies. Our hosting provider, GitHub, may record technical data such as your IP address to keep the site secure.",
+				"**Photos of our events:** we show photos of past events on this website, because we want to show what our community does. Are you in a photo and would you rather not be? Email us and we'll remove it."
+			]
+		},
+		{
+			"title": "Who else handles your data",
+			"text": [
+				"We use a few services that store or process data for us: Google (our form and email), EmailOctopus (our newsletter) and GitHub (hosting of this website). We don't sell your data or share it with others for their own marketing.",
+				"Some of these companies are based outside the European Union, in the United Kingdom or the United States. When data goes there, it is protected by an adequacy decision of the European Commission or by standard contractual clauses."
+			]
+		},
+		{
+			"title": "How long we keep it",
+			"text": [
+				"**Waitlist and emails:** for as long as we're in contact with you, and at most two years after our last contact.",
+				"**Newsletter:** until you unsubscribe."
+			]
+		},
+		{
+			"title": "Your rights",
+			"text": [
+				"You can ask us to show, correct, delete or transfer your data, or to stop using it. You can also withdraw your consent at any time. Email contact@climatetechconnect.nl and we'll reply within one month.",
+				"Not happy with how we handle your data? Please tell us first. You also have the right to file a complaint with the Dutch Data Protection Authority, the Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl)."
+			]
+		},
+		{
+			"title": "Links to other websites",
+			"text": [
+				"Our site links to other services, such as Luma for event sign-ups, LinkedIn and the Climate Tech Summit platform. They have their own privacy statements."
+			]
+		},
+		{
+			"title": "Changes",
+			"text": [
+				"We'll update this page when something changes, for example when our platform opens."
+			]
+		}
+	]
+}

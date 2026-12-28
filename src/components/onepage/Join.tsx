@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/atoms/Container";
 import { Heading } from "@/components/atoms/Heading";
 import { Text } from "@/components/atoms/Text";
@@ -44,6 +45,12 @@ export const Join = () => (
 						>
 							{join.button}
 						</Button>
+						<Text is="p" className="mt-5 text-xs text-white/80">
+							How we handle your data:{" "}
+							<Link href="/privacy" className="underline underline-offset-2 hover:text-white">
+								privacy statement
+							</Link>
+						</Text>
 					</div>
 				</div>
 				{showNewsletter && (
