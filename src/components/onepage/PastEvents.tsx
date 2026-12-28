@@ -27,7 +27,7 @@ export const PastEvents = () => (
 								src={`/img/events/past/${event.image}.jpg`}
 								alt={event.title}
 								fill
-								className={`object-cover ${index === 0 ? "object-[50%_45%]" : ""}`}
+								className={`object-cover`}
 							/>
 						</div>
 						<div className="relative flex grow flex-col items-start p-6">
