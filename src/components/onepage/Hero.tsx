@@ -11,8 +11,8 @@ import page from "@/data/onepage.json";
 export const Hero = () => (
 	<section className="overflow-hidden">
 		<Container className="pb-20 pt-10 md:pb-28 xl:pt-7">
-			<div className="grid grid-cols-1 gap-12 lg:grid-cols-7 lg:gap-16 xl:gap-28">
-				<header className="flex flex-col items-start justify-between gap-10 lg:col-span-3">
+			<div className="grid grid-cols-1 gap-12 lg:grid-cols-7 lg:gap-16 xl:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] xl:gap-12">
+				<header className="flex flex-col items-start justify-between gap-10 lg:col-span-3 xl:col-span-1">
 					<div>
 						<Heading className="mb-8 text-4xl font-extralight tracking-wider xl:text-6xl/[4.5rem]">
 							{page.hero.title}
@@ -41,12 +41,12 @@ export const Hero = () => (
 						</div>
 					</div>
 				</header>
-				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-3 lg:col-span-4">
+				<div className="grid grid-cols-1 gap-3.5 sm:h-200 sm:grid-cols-[1.35fr_1fr_1fr] lg:col-span-4 xl:col-span-1">
 					<div className="grid grid-rows-5 gap-3.5">
 						<div className="relative row-span-3 w-full overflow-hidden rounded-2xl bg-gray-300 pb-[66%] sm:pb-0">
 							<Image
-								src="/img/1.png"
-								alt="Climate Tech Summit in the Posthoornkerk"
+								src="/img/hero-summit-2026.jpg"
+								alt="Climate Tech Summit 2026 in Antwerp"
 								fill
 								className="object-cover"
 							/>
