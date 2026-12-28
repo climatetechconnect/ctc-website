@@ -28,7 +28,7 @@ export const WhatWeDo = () => (
 					>
 						{card.badge && (
 							<div className="absolute right-4 top-4 flex h-24 w-24 items-center justify-center md:right-6 md:top-6 md:h-28 md:w-28">
-								<Badge className="absolute inset-0 h-full w-full [&_path]:fill-blue-600" />
+								<Badge className="absolute inset-0 h-full w-full motion-safe:animate-[spin_24s_linear_infinite] [&_path]:fill-blue-600" />
 								<Text className="relative w-min text-center font-sometype-mono text-2xs/[0.875rem] lowercase text-white md:text-sm/4">
 									{card.badge}
 								</Text>
