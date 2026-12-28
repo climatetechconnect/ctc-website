@@ -57,13 +57,16 @@ export const About = () => (
 									href={member.linkedin}
 									target="_blank"
 									rel="noreferrer"
-									className="font-montserrat text-base font-semibold text-gray-900 underline-offset-4 hover:underline"
+									aria-label={`${member.name} on LinkedIn`}
+									className="group block"
 								>
-									{member.name}
+									<span className="block font-montserrat text-base font-semibold text-gray-900">
+										{member.name}
+									</span>
+									<span className="block font-sometype-mono text-sm text-blue-600 underline-offset-4 group-hover:underline">
+										LinkedIn
+									</span>
 								</a>
-								<Text is="p" className="font-sometype-mono text-sm text-blue-600">
-									LinkedIn
-								</Text>
 							</div>
 						</li>
 					))}
