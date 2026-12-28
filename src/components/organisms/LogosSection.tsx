@@ -22,11 +22,17 @@ export const LogosSection = ({ heading, logos }: Props) => {
 					<Heading is="h2" className="mb-20">
 						{heading}
 					</Heading>
-					<ul className="flex flex-wrap items-center justify-around gap-12 sm:justify-between">
+					<ul className="grid grid-cols-2 items-center justify-items-center gap-x-10 gap-y-12 sm:flex sm:flex-wrap sm:justify-between sm:gap-12">
 						{logos.map(({ src, alt = "", width, height, href }, index) => (
 							<li key={index}>
 								<Link href={href} target="_blank" className="transition-opacity hover:opacity-70">
-									<Image src={src} alt={alt} width={width} height={height} />
+									<Image
+										src={src}
+										alt={alt}
+										width={width}
+										height={height}
+										className="h-auto max-w-full"
+									/>
 								</Link>
 							</li>
 						))}

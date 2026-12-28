@@ -42,39 +42,46 @@
 	},
 	"our_partners": [
 		{
-			"src": "/img/logos/deroos.png",
-			"alt": "deroos logo",
-			"width": 121,
-			"height": 35,
-			"href": "https://www.linkedin.com/company/de-rooseu/about/"
-		},
-		{
-			"src": "/img/logos/amsterdam-standard.png",
-			"alt": "amsterdam standard logo",
-			"width": 230,
-			"height": 35,
+			"src": "/img/logos/amsterdam-standard.svg",
+			"alt": "Amsterdam Standard",
+			"width": 210,
+			"height": 32,
 			"href": "https://www.linkedin.com/company/amsterdam-standard/about/"
 		},
 		{
-			"src": "/img/logos/endeit.png",
-			"alt": "endeit logo",
-			"width": 200,
-			"height": 46,
+			"src": "/img/logos/deroos.svg",
+			"alt": "De Roos",
+			"width": 128,
+			"height": 32,
+			"href": "https://www.linkedin.com/company/de-rooseu/about/"
+		},
+		{
+			"src": "/img/logos/endeit.svg",
+			"alt": "Endeit Capital",
+			"width": 170,
+			"height": 39,
 			"href": "https://www.linkedin.com/company/endeitcapital/about/"
 		},
 		{
-			"src": "/img/logos/vpcapital.png",
-			"alt": "vpcapital logo",
-			"width": 180,
-			"height": 42,
-			"href": "https://www.linkedin.com/company/vpcapital-familyoffice/about/"
+			"src": "/img/logos/goeie-grutten.svg",
+			"alt": "Stichting Goeie Grutten",
+			"width": 150,
+			"height": 53,
+			"href": "https://stichtinggoeiegrutten.nl/"
 		},
 		{
-			"src": "/img/logos/sfpim.png",
-			"alt": "sfpim logo",
-			"width": 94,
-			"height": 34,
+			"src": "/img/logos/sfpim.svg",
+			"alt": "SFPIM",
+			"width": 98,
+			"height": 35,
 			"href": "https://www.linkedin.com/company/sfpi-fpim/"
+		},
+		{
+			"src": "/img/logos/vpcapital.svg",
+			"alt": "VP Capital",
+			"width": 165,
+			"height": 39,
+			"href": "https://www.linkedin.com/company/vpcapital-familyoffice/about/"
 		}
 	],
 	"footer": {
