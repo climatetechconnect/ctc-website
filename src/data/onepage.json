@@ -73,7 +73,8 @@
 			"link": "See past events"
 		},
 		"platform": {
-			"label": "Platform · opening in 2027",
+			"label": "Platform",
+			"badge": "platform opening in 2027",
 			"title": "We match you to relevant partners",
 			"text": "Fill in your “ask card” and get matched with relevant people across Europe, based on what you need right now. The more specific, the better! Your contact details are only shared when you both say yes.",
 			"link": "I'm interested"
