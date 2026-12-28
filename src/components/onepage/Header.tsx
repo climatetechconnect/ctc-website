@@ -33,7 +33,7 @@ export const Header = () => (
 					</Link>
 					<Link
 						href="/#join"
-						className="rounded-3xl bg-gray-900 px-4 py-1.5 font-sometype-mono text-md uppercase text-white transition-colors hover:bg-gray-700"
+						className="rounded-3xl bg-gray-900 px-4 py-1.5 font-sometype-mono text-md uppercase text-white transition-colors hover:bg-green-600 hover:text-gray-900"
 					>
 						Join us
 					</Link>
